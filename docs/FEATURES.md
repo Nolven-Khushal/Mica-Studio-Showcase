@@ -26,9 +26,11 @@ Customer orders arrive on the phone and across the counter. They used to go into
 - **Find anything in a second**: name, phone, order number, design.
 - **"Make sales invoice"** opens a new invoice already filled: customer, items, quantities, stock picked (and what is not in stock becomes an order-first line). Every field stays editable, so half-written details can be fixed before saving, and saving stamps the order.
 - **A small book beside every invoice**: on a sales invoice it lists the open orders; on a purchase invoice it lists **what customers were promised but nobody has bought yet**, added up per product, and one tap puts it on the invoice. Saving the purchase marks those orders "stock ready". A quick note box writes a phone order without leaving the invoice.
+- **Order complete:** an order that never became an invoice of its own can be closed by hand: it stays in the book, crossed out, and leaves the open orders.
 - **Promised is not free**: open orders are visible next to stock, and the stock reset warns when orders are still open.
 
 ## Selling
+- **Ship to a different person or address:** an optional ship-to name, address and contact on the invoice; the exported tax invoice prints it as the consignee while the bill-to stays the customer, and repeats the bill-to when nothing is typed.
 - **Sales invoices** with one vertical or several on the same bill (the Mica / Plywood / WPC switch sits right above the lines it controls); saved customer or walk-in; GST type from the GSTIN.
 - **Pick the exact batch** for every line, so cost and profit are exact. The selling price fills from the rate sheet and any change is flagged to the owner.
 - **Order first (not in stock):** sell before the goods arrive. The line waits, shows as negative stock, and fills by itself, oldest sale first, when the purchase invoice is entered.
