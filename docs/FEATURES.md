@@ -36,6 +36,7 @@ Customer orders arrive on the phone and across the counter. They used to go into
 - **Order first (not in stock):** sell before the goods arrive. The line waits, shows as negative stock, and fills by itself, oldest sale first, when the purchase invoice is entered.
 - **Freight loading / unloading** as a separate no-GST charge, shown as income.
 - **Official GST tax invoice** export, PDF and WhatsApp, with the paper bill attached.
+- **Fix an invoice number later, even after dispatch:** the number can be edited without undoing the dispatch (staff too), and the app offers to renumber the invoices that follow it in the same series, listing every change first.
 - **Invoice numbers continue from whatever was typed last** (469, then 470; or MS/2627/11566, then 11567), and the next number can be fixed in Settings.
 - **Sales list** with profit, dispatch and payment status per invoice, filters, an Excel-style lines view, saved views.
 
